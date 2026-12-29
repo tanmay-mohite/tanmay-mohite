@@ -1,39 +1,70 @@
-# Hi, I'm Tanmay Mohite
+<div align="center">
 
-I'm a B.Sc. Computer Science student at the University of Mumbai who enjoys building practical, full-stack web applications and exploring AI integrations.
+  <a href="https://github.com/tanmay-mohite">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1000&color=61DAFB¢er=true&vCenter=true&width=600&lines=Hi%2C+I'm+Tanmay+Mohite+%F0%9F%91%8B;B.Sc.+Computer+Science+Student;Full-Stack+Web+Developer;AI+%26+LLM+Enthusiast" alt="Typing SVG" />
+  </a>
 
-### Tech Stack
+  <p>
+    <img src="https://komarev.com/ghpvc/?username=tanmay-mohite&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views" />
+  </p>
 
-**Languages**
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+  <p>
+    I'm a B.Sc. Computer Science student at the <b>University of Mumbai</b> passionate about building practical, full-stack web applications and integrating AI into everyday tools.
+  </p>
 
-**Frameworks & Tools**
-![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
+</div>
 
-**Database & AI / ML**
-![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white)
-![Google Gemini](https://img.shields.io/badge/Google%20Gemini-8E75B2?style=for-the-badge&logo=google-gemini&logoColor=white)
-![Hugging Face](https://img.shields.io/badge/DistilBERT-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
+---
 
-### Featured Projects
-- **[Student Companion](https://github.com/tanmay-mohite/student-companion)** — A full-stack web app for students with an AI text summarizer, revision schedule generator, attendance heatmap, and assignment tracker.
-- **Shinroo** — A couples-focused web app featuring a shared task manager, trip planner, expense tracker, and media storage.
-- **SMS & Email Spam/Phishing Detection** — Mini project comparing classical ML models and DistilBERT with cross-dataset evaluation.
+### 🚀 Tech Stack
 
-### Currently Exploring
-- Building modular full-stack apps with LLM APIs
-- IT Support & Data Management
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=python,js,c,cpp,html,css,flask,react,vite,mongodb,git,vscode" alt="Tech Stack Icons" />
+</div>
 
-### Connect
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/tanmay-mohite)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/your-profile)
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:your-email@example.com)
+<br>
+
+<div align="center">
+  <img src="https://img.shields.io/badge/Google%20Gemini-8E75B2?style=for-the-badge&logo=google-gemini&logoColor=white" />
+  <img src="https://img.shields.io/badge/DistilBERT-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" />
+  <img src="https://img.shields.io/badge/MongoDB%20Atlas-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white" />
+</div>
+
+---
+
+### 💻 Featured Projects
+
+| Project | Description | Tech |
+| :--- | :--- | :--- |
+| **[Student Companion](https://github.com/tanmay-mohite/student-companion)** | Full-stack web app with an AI text summarizer, revision schedule generator, attendance heatmap, and assignment tracker. | `Flask` `MongoDB` `Gemini API` |
+| **Shinroo** | Couples-focused web app featuring a shared task manager, trip planner, expense tracker, and media storage. | `HTML/CSS/JS` `MongoDB` |
+| **SMS & Email Spam/Phishing Detection** | Mini project comparing classical ML models and DistilBERT with cross-dataset evaluation. | `Python` `ML` `DistilBERT` |
+
+---
+
+### 📊 GitHub Stats
+
+<div align="center">
+  <img height="170em" src="https://github-readme-stats.vercel.app/api?username=tanmay-mohite&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="Tanmay's GitHub stats" />
+  <img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=tanmay-mohite&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="Top Languages" />
+</div>
+
+<div align="center">
+  <img src="https://streak-stats.demolab.com?user=tanmay-mohite&theme=tokyonight&hide_border=true&background=0D1117" alt="GitHub Streak" />
+</div>
+
+---
+
+### 🤝 Connect With Me
+
+<div align="center">
+  <a href="https://github.com/tanmay-mohite">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+  <a href="https://linkedin.com/in/your-profile">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="mailto:your-email@example.com">
+    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
+  </a>
+</div>

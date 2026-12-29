@@ -1,22 +1,20 @@
 <div align="center">
 
-  <a href="https://github.com/tanmay-mohite">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1000&color=61DAFB¢er=true&vCenter=true&width=600&lines=Hi%2C+I'm+Tanmay+Mohite+%F0%9F%91%8B;B.Sc.+Computer+Science+Student;Full-Stack+Web+Developer;AI+%26+LLM+Enthusiast" alt="Typing SVG" />
-  </a>
+  <h1>Hi, I'm Tanmay Mohite</h1>
 
   <p>
-    <img src="https://komarev.com/ghpvc/?username=tanmay-mohite&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views" />
+    B.Sc. Computer Science student at the <b>University of Mumbai</b> passionate about building practical, full-stack web applications and integrating AI into everyday tools.
   </p>
 
   <p>
-    I'm a B.Sc. Computer Science student at the <b>University of Mumbai</b> passionate about building practical, full-stack web applications and integrating AI into everyday tools.
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=61DAFB&center=true&vCenter=true&width=500&lines=Full-Stack+Web+Developer;Python+%26+Flask+Builder;AI+%26+LLM+Enthusiast" alt="Typing SVG" />
   </p>
 
 </div>
 
 ---
 
-### 🚀 Tech Stack
+### Tech Stack
 
 <div align="center">
   <img src="https://skillicons.dev/icons?i=python,js,c,cpp,html,css,flask,react,vite,mongodb,git,vscode" alt="Tech Stack Icons" />
@@ -25,14 +23,14 @@
 <br>
 
 <div align="center">
-  <img src="https://img.shields.io/badge/Google%20Gemini-8E75B2?style=for-the-badge&logo=google-gemini&logoColor=white" />
-  <img src="https://img.shields.io/badge/DistilBERT-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" />
-  <img src="https://img.shields.io/badge/MongoDB%20Atlas-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white" />
+  <img src="https://img.shields.io/badge/Google%20Gemini-8E75B2?style=for-the-badge&logo=google-gemini&logoColor=white" alt="Google Gemini" />
+  <img src="https://img.shields.io/badge/DistilBERT-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="DistilBERT" />
+  <img src="https://img.shields.io/badge/MongoDB%20Atlas-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB Atlas" />
 </div>
 
 ---
 
-### 💻 Featured Projects
+### Featured Projects
 
 | Project | Description | Tech |
 | :--- | :--- | :--- |
@@ -42,12 +40,7 @@
 
 ---
 
-### 📊 GitHub Stats
-
-<div align="center">
-  <img height="170em" src="https://github-readme-stats.vercel.app/api?username=tanmay-mohite&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="Tanmay's GitHub stats" />
-  <img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=tanmay-mohite&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="Top Languages" />
-</div>
+### GitHub Activity
 
 <div align="center">
   <img src="https://streak-stats.demolab.com?user=tanmay-mohite&theme=tokyonight&hide_border=true&background=0D1117" alt="GitHub Streak" />
@@ -55,7 +48,7 @@
 
 ---
 
-### 🤝 Connect With Me
+### Connect With Me
 
 <div align="center">
   <a href="https://github.com/tanmay-mohite">
